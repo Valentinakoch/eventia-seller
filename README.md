@@ -45,7 +45,7 @@ El trabajo sobre este servicio incluyó:
 - Eliminación de eventos restringida si tienen pedidos asociados
 - Restauración automática de stock ante pedidos pendientes vencidos, con conservación del historial de cancelados
 - Notificación automática al servicio Buyer cuando se cancela un pedido
-- Desactivar organizadores restringido si tiene pedidos asociados. 
+- Desactivar organizadores restringido si tiene entradas vendidas de algun evento propio. 
 
 ## Arquitectura
 
@@ -64,9 +64,18 @@ Next.js · React · TypeScript · Prisma · PostgreSQL · Clerk · Vercel · Git
 
 
 ## Capturas
+**Organizador**
+<img width="1877" height="890" alt="Captura de pantalla 2026-07-12 215459" src="https://github.com/user-attachments/assets/9b90229d-e441-42b7-9860-485fb7f7d22f" />
+<img width="1898" height="906" alt="Captura de pantalla 2026-07-12 215531" src="https://github.com/user-attachments/assets/a9afa13b-85ba-43e4-9621-30973b157509" />
+<img width="1637" height="831" alt="Captura de pantalla 2026-07-12 215612" src="https://github.com/user-attachments/assets/35d600bf-65b7-4435-8ab8-46bd2eb1cd51" />
+**Panel de administrador**
+<img width="1851" height="821" alt="Captura de pantalla 2026-07-12 215748" src="https://github.com/user-attachments/assets/8790db4b-730a-4f8b-9539-998ba3791560" />
+<img width="1893" height="842" alt="Captura de pantalla 2026-07-12 215818" src="https://github.com/user-attachments/assets/71d68b19-51e8-40f5-8a22-165d4de42c7b" />
+<img width="1642" height="760" alt="image" src="https://github.com/user-attachments/assets/3e91a36d-92a4-4512-9b0f-40b6fe597dd9" />
 
-*(Agregar imágenes del Login, Panel de Eventos, Reportes y Administración)*
 
----
+
+
+
 
 *Proyecto académico — Ingeniería y Arquitectura Web, Universidad Nacional del Sur (2026).*
