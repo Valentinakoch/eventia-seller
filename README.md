@@ -75,7 +75,3 @@ Next.js · React · TypeScript · Prisma · PostgreSQL · Clerk · Vercel · Git
 
 
 
-
-
-
-*Proyecto académico — Ingeniería y Arquitectura Web, Universidad Nacional del Sur (2026).*
